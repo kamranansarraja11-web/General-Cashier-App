@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "General Cashier Daily Store Register",
+  "short_name": "CashierApp",
+  "description": "Daily store cash register, Pakistani currency denomination breakdown, party ledger entries, balance reconciliation, expenses, digital payments, and WhatsApp/PDF reporting.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
